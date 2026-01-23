@@ -152,7 +152,7 @@ const HeroSequence = () => {
                     This Is F5
                 </h1>
                 <p className="mt-4 text-xl md:text-2xl text-white/80 font-light tracking-widest">
-                    India's Top Competitive Club.
+                    India&apos;s Top Competitive Club.
                 </p>
             </div>
 
