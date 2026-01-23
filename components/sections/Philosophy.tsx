@@ -9,10 +9,10 @@ import ScrollSection from "../ScrollSection";
 gsap.registerPlugin(ScrollTrigger);
 
 const philosophyPoints = [
-    { title: "High Press", desc: "We don't wait. We take." },
-    { title: "Lethal Counters", desc: "From defense to goal in 10 seconds." },
-    { title: "Total Football", desc: "Fluidity in every position." },
-    { title: "Youth Driven", desc: "Building the future, today." },
+    { title: "High Press", desc: "We don't wait for the game to come to us. We take the initiative, applying immediate pressure to win back possession high up the pitch." },
+    { title: "Lethal Counters", desc: "Transitioning from defense to attack with explosive speed. Our goal is to capitalize on turnover moments and find the net within seconds." },
+    { title: "Total Football", desc: "Fluidity is our foundation. Players interchange positions seamlessly, creating overloads and breaking down stubborn defenses." },
+    { title: "Youth Driven", desc: "Investing in the next generation. We believe in nurturing young talent and giving them the platform to shine on the biggest stages." },
 ];
 
 const Philosophy = () => {
@@ -42,7 +42,7 @@ const Philosophy = () => {
 
     return (
         <ScrollSection className="bg-aurora-navy py-24">
-            <div ref={containerRef} className="container mx-auto px-4 flex flex-col md:flex-row items-center gap-16">
+            <div ref={containerRef} className="container mx-auto px-6 md:px-12 lg:px-24 flex flex-col md:flex-row items-center gap-16">
 
                 {/* Left: Text */}
                 <div className="w-full md:w-1/2 space-y-12">

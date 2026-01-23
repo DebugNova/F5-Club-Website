@@ -9,10 +9,10 @@ import ScrollSection from "../ScrollSection";
 gsap.registerPlugin(ScrollTrigger);
 
 const milestones = [
-    { year: "FEB 2025", title: "The Foundation", desc: "Founded by Z. A new era begins." },
-    { year: "MAR 2025", title: "SG Scrims", desc: "Major competitive experience gained." },
-    { year: "AUG 2025", title: "Domination", desc: "Entered India Competitive Scene. Dominated the field." },
-    { year: "JAN 2026", title: "Top Club", desc: "Recognized as the #1 Club in Indian competition." },
+    { year: "FEB 2025", title: "The Foundation", desc: "Founded by the visionary Z, F5 Club emerged with a singular mission: to redefine competitive football on Roblox. A new era of professionalism and tactical brilliance begins." },
+    { year: "MAR 2025", title: "SG Scrims", desc: "The first test of fire. Participating in high-level SG Scrims, the team honed its coordination and lethal counter-attacking style, gaining invaluable competitive experience." },
+    { year: "AUG 2025", title: "Domination", desc: "Arrival on the big stage. Entered the relentless India Competitive Scene and immediately made an impact, dominating established teams with our signature 'Total Football' approach." },
+    { year: "JAN 2026", title: "Top Club", desc: "The summit reached. Officially recognized as the #1 Club in Indian competition. A testament to months of hard work, discipline, and an unwavering winning mentality." },
 ];
 
 const Origins = () => {

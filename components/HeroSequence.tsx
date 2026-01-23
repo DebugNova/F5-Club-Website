@@ -25,7 +25,7 @@ const HeroSequence = () => {
             // Need to pad correctly: 001, 010, 100
             const formattedIndex = i.toString().padStart(3, "0");
             const img = new Image();
-            img.src = `/updated-sequence/ezgif-frame-${formattedIndex}.jpg`;
+            img.src = `/new-sequence/ezgif-frame-${formattedIndex}.jpg`;
             img.onload = () => {
                 loadedCount++;
                 if (loadedCount === frameCount) {
@@ -156,10 +156,7 @@ const HeroSequence = () => {
                 </p>
             </div>
 
-            {/* Scroll indicator maybe? */}
-            <div className="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50 text-sm animate-bounce">
-                SCROLL TO BEGIN
-            </div>
+
         </div>
     );
 };

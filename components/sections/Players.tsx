@@ -92,8 +92,8 @@ const TiltCard = ({ player, index }: { player: typeof players[0], index: number 
 
 const Players = () => {
     return (
-        <ScrollSection className="py-24 px-4 bg-[#080b14]">
-            <div className="container mx-auto">
+        <ScrollSection className="py-24 bg-[#080b14]">
+            <div className="container mx-auto px-6 md:px-12 lg:px-24">
                 <h2 className="text-5xl md:text-8xl font-black text-center text-white/5 uppercase mb-16 tracking-tighter select-none">
                     The Squad
                 </h2>

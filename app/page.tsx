@@ -7,6 +7,7 @@ import Origins from "@/components/sections/Origins";
 import Philosophy from "@/components/sections/Philosophy";
 import Players from "@/components/sections/Players";
 import Achievements from "@/components/sections/Achievements";
+import AboutOwner from "@/components/sections/AboutOwner";
 import Community from "@/components/sections/Community";
 
 export default function Home() {
@@ -32,6 +33,7 @@ export default function Home() {
       <Philosophy />
       <Players />
       <Achievements />
+      <AboutOwner />
       <Community />
     </main>
   );

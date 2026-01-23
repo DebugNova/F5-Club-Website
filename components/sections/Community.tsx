@@ -28,7 +28,7 @@ const Community = () => {
                     transition={{ duration: 0.8, delay: 0.2 }}
                     className="text-xl md:text-2xl text-white/70 max-w-2xl mx-auto"
                 >
-                    Join thousands of passionate fans in Neoport and across the world. Be part of our story.
+                    Join thousands of passionate fans in BLR INDIA COMP and across the world. Be part of our story.
                 </motion.p>
 
                 <motion.div
@@ -49,7 +49,7 @@ const Community = () => {
                     </a>
                 </motion.div>
 
-                <div className="pt-20 grid grid-cols-2 md:grid-cols-4 gap-8 opacity-50">
+                <div className="pt-20 grid grid-cols-2 md:grid-cols-4 gap-4 opacity-50">
                     <div className="text-white/50 text-sm tracking-widest uppercase text-center">
                         Instagram
                         <span className="block text-white font-bold mt-1">@F5_Club</span>
