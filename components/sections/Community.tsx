@@ -49,24 +49,7 @@ const Community = () => {
                     </a>
                 </motion.div>
 
-                <div className="pt-20 grid grid-cols-2 md:grid-cols-4 gap-4 opacity-50">
-                    <div className="text-white/50 text-sm tracking-widest uppercase text-center">
-                        Instagram
-                        <span className="block text-white font-bold mt-1">@F5_Club</span>
-                    </div>
-                    <div className="text-white/50 text-sm tracking-widest uppercase text-center">
-                        Twitter
-                        <span className="block text-white font-bold mt-1">@F5_Official</span>
-                    </div>
-                    <div className="text-white/50 text-sm tracking-widest uppercase text-center">
-                        Youtube
-                        <span className="block text-white font-bold mt-1">F5 Gaming</span>
-                    </div>
-                    <div className="text-white/50 text-sm tracking-widest uppercase text-center">
-                        TikTok
-                        <span className="block text-white font-bold mt-1">F5_India</span>
-                    </div>
-                </div>
+
             </div>
         </ScrollSection>
     );

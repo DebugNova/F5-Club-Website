@@ -2,7 +2,12 @@
 
 import { useRef } from "react";
 import { motion, useMotionTemplate, useMotionValue, useSpring } from "framer-motion";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
 import ScrollSection from "../ScrollSection";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const players = [
     { name: "Z", pos: "Captain / CF", img: "/images/z.png" },
@@ -91,11 +96,39 @@ const TiltCard = ({ player, index }: { player: typeof players[0], index: number 
 };
 
 const Players = () => {
+    const containerRef = useRef<HTMLDivElement>(null);
+    const titleRef = useRef<HTMLHeadingElement>(null);
+
+    useGSAP(
+        () => {
+            if (!titleRef.current) return;
+
+            const words = titleRef.current.children;
+
+            // Title Animation
+            gsap.from(words, {
+                y: 100,
+                opacity: 0,
+                duration: 1.5,
+                stagger: 0.2,
+                ease: "power3.out",
+                scrollTrigger: {
+                    trigger: containerRef.current,
+                    start: "top 80%",
+                    end: "top 40%",
+                    scrub: 1,
+                },
+            });
+        },
+        { scope: containerRef }
+    );
+
     return (
         <ScrollSection className="py-24 bg-[#080b14]">
-            <div className="container mx-auto px-6 md:px-12 lg:px-24">
-                <h2 className="text-5xl md:text-8xl font-black text-center text-white/5 uppercase mb-16 tracking-tighter select-none">
-                    The Squad
+            <div ref={containerRef} className="container mx-auto px-6 md:px-12 lg:px-24">
+                <h2 ref={titleRef} className="text-5xl md:text-8xl font-black text-center text-white/5 uppercase mb-16 tracking-tighter select-none overflow-hidden">
+                    <span className="inline-block translate-y-0">The</span>{" "}
+                    <span className="inline-block translate-y-0 text-white/10">Squad</span>
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     {players.map((player, index) => (

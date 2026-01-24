@@ -103,7 +103,7 @@ const AboutOwner = () => {
 
                 {/* Image */}
                 <div className="w-full md:w-1/2 flex justify-center md:justify-end order-1 md:order-2">
-                    <div className="relative w-full max-w-[500px] aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 group">
+                    <div className="relative w-full max-w-[500px] aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 group transition-all duration-500 ease-out hover:scale-[1.02] hover:shadow-[0_0_40px_-10px_rgba(255,215,0,0.3)] hover:border-aurora-gold/50">
                         <div className="absolute inset-0 bg-gradient-to-t from-aurora-navy/80 via-transparent to-transparent z-10" />
                         <img
                             ref={imageRef}
